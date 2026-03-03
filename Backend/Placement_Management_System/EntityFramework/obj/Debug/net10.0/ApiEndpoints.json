@@ -1,5 +1,87 @@
 [
   {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "Apply",
+    "RelativePath": "api/AppController/App/Apply",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "apply",
+        "Type": "EntityFramework.Models.Application",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getApplication",
+    "RelativePath": "api/AppController/App/GetApplication",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getCompany",
+    "RelativePath": "api/AppController/App/GetCompnay",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getJobs",
+    "RelativePath": "api/AppController/App/GetJobs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getJobs",
+    "RelativePath": "api/AppController/App/GetJobs/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getPlacementDrife",
+    "RelativePath": "api/AppController/App/PlacementDrife",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EntityFramework.Controllers.AppController",
+    "Method": "getSortlistedStudent",
+    "RelativePath": "api/AppController/App/ShortlistedStudent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "EntityFramework.Controllers.UsersController",
     "Method": "AddUser",
     "RelativePath": "api/Users/AddStudent",

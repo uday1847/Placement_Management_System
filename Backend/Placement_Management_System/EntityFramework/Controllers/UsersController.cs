@@ -89,8 +89,7 @@ namespace EntityFramework.Controllers
             if( await _placementDbContext.Users.AnyAsync(u => u.Email == user.Email))
                  return BadRequest("Email Allready Existed..!");
 
-            if (user.Role == "Student")
-                return BadRequest("Please Execute addStudent Method..!");
+            
 
             var result = await _placementDbContext.Users.AddAsync(user);
             await _placementDbContext.SaveChangesAsync();
@@ -114,6 +113,8 @@ namespace EntityFramework.Controllers
             if(existingUser == null)
                   return NotFound("User id Not Found");
 
+
+            
             existingUser.Email = user.Email;
             existingUser.Role = user.Role;
             existingUser.Name = user.Name;

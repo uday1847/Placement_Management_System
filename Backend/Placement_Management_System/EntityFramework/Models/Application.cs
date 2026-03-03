@@ -24,12 +24,12 @@ public partial class Application
 
     [ForeignKey("JobId")]
     [InverseProperty("Applications")]
-    public virtual Job Job { get; set; } = null!;
+    public virtual Job? Job { get; set; } = null!;
 
     [InverseProperty("Application")]
-    public virtual ICollection<ShortlistedStudent> ShortlistedStudents { get; set; } = new List<ShortlistedStudent>();
+    public virtual ICollection<ShortlistedStudent>? ShortlistedStudents { get; set; } = new List<ShortlistedStudent>();
 
     [ForeignKey("StudentId")]
     [InverseProperty("Applications")]
-    public virtual Student Student { get; set; } = null!;
+    public virtual Student? Student { get; set; } = null!;
 }
